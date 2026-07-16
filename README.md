@@ -7,4 +7,4 @@ In the present repo you can find some diagrams and CAD files for the Blimps cons
  
 
 # :warning: IMPORTANT :warning:
-If you need access to the main files to edit/download or upload. Use the Fusion360 repository for the club. Ask the PhD students for the access and/or the lead of the club. 
+If you need access to the main files to edit/download or upload. Use the Fusion360 repository for the club. Ask the PhD students for the access and/or the club lead. 
