@@ -1,4 +1,4 @@
-# PCB Blimb
+# PCB Blimp
 
 The next PCB is the current one for the blimp, please if you notice there is a new one update it. 
 
